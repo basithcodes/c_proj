@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.5)
-project(c_proj VERSION 0.0.1 LANGUAGES C CXX)
+project(c_proj VERSION 0.0.1 LANGUAGES C)
 
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(EXEC_NAME main)
